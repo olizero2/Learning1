@@ -10,4 +10,22 @@ for name in names:
 
 for num in possibilites:
     chosen = random.choice(possibilites)
-    print("num")
+
+
+if num == 1:
+    print("unlucky, just 1!")
+
+elif num == 2:
+    print("I guess, 2")
+
+elif num == 3:
+    print("Well thats something, 3")
+
+elif num == 4:
+    print("You're getting there, 4")
+
+elif num == 5:
+    print("Thats amazing, im happy for you, 5")
+
+elif num == 6:
+    print("I cannot believe it, 6!!")
